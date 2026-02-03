@@ -11,6 +11,27 @@ This project contains a simple Python script `hello.py` that checks for a greeti
 ### Prerequisites
 
 - Python 3.x
+- `uv` (optional, for faster dependency management)
+
+### Setup
+
+1.  Create a virtual environment:
+    ```bash
+    uv venv
+    # OR
+    python -m venv .venv
+    ```
+
+2.  Activate the virtual environment:
+    - Windows: `.venv\Scripts\activate`
+    - Mac/Linux: `source .venv/bin/activate`
+
+3.  Install dependencies:
+    ```bash
+    uv pip install gradio
+    # OR
+    pip install gradio
+    ```
 
 ### Running the Application
 
@@ -26,4 +47,18 @@ To run the unit tests, use the following command:
 
 ```bash
 python -m unittest test_hello.py
+```
+
+### Running Gradio App
+
+To run the Gradio web interface:
+
+```bash
+pip install gradio
+python app.py
+```
+
+To run Gradio tests:
+```bash
+python -m unittest test_app.py
 ```
